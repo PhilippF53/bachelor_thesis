@@ -76,7 +76,7 @@ c68bf38eca473f046ff8a67f24908402,72,medium,12,11,codellama-7b|codellama-13b|sqlc
 6f53a391803896b940c3c4d82d9350a4,74,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 f44abfb3d07cdb9ebe93bb8702ba9d2c,75,hard,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 c1287eb990bc61d2daa28c359f2cf293,76,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-04b3c1d2e1694aabd62095b2d46a67f5,77,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
+04b3c1d2e1694aabd62095b2d46a67f5,77,medium,12,10,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
 049d61d860667e76709955acab81ca32,78,medium,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 62e62ee66eefc745181d92ee50995260,79,medium,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 ff4c194ec419f633f971ff4935cf3c8a,80,medium,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -240,7 +240,7 @@ b1a7d9c310951b4521954b925908f025,234,medium,12,10,codellama-7b|codellama-13b|gpt
 47c4a3c3497469555c0f347b474553a6,238,medium,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 8c2015d414336b5c7aa8b5dbb5f701cc,239,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 0dde689bf72ef9edd183eb73843dba07,240,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-6abe7a7c6d15b4a864d3b32398030fa0,241,easy,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
+6abe7a7c6d15b4a864d3b32398030fa0,241,easy,12,11,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
 524b900262a649c63ab67db64982e115,242,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 9e6498d2f5478108edc37eb0a1b84de0,243,medium,12,9,sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 8f046fc86438edc123407b77c0ed13e4,244,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -270,7 +270,7 @@ b37a8c020bf1fac74ceb80a300d156f9,266,medium,12,11,codellama-7b|codellama-13b|sql
 6094281ca970b15fc826be7e99dc7140,268,medium,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 aefb8b289fd75b98a5f1934ffc8d9e27,269,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 3b9c75ae41f026bdb8f7a973d68b6109,270,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-e37649b895c95b8f43377ae5b9f00fbc,271,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
+e37649b895c95b8f43377ae5b9f00fbc,271,medium,12,9,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
 2f2ad6ee60c062d082c0af292dbf132a,272,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 5994caba02909de60529e44302f6b2e8,273,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 17e92620a0e96a73d7aff3cd95fa77ee,274,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -312,7 +312,7 @@ c75292355ffc741b5378814626eb84be,309,medium,12,11,codellama-7b|codellama-13b|sql
 ba004a3e4242e9bae1c49388678321ec,310,easy,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 1d61a62087b0c19fb54992b1e1e28367,311,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 6a120ef73184a6b8738b29e9b056cc66,312,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-46680cc4c9fccef81e28d46621eeeda5,313,easy,12,11,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b
+46680cc4c9fccef81e28d46621eeeda5,313,easy,12,10,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b
 92192b722609bdf78eabc50bfce3ad8b,314,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 c6aafd9ba8dfe6c32c1da0c6bed2e111,315,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 a5b1dd05e35aa5c4fb09888b4240e941,316,hard,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -454,7 +454,7 @@ fdbc41308183acc7f9b2efee20a3c131,451,medium,12,11,codellama-7b|codellama-13b|sql
 a619d5854b9eb9d0df34539f613cafc4,452,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 0e642608874d252c87210c63bfff9aba,453,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 943a33c15cbb89b867f73baed5d8ead9,454,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-8b519eadcd24bb52b3e35f8deb1278c2,455,medium,12,10,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
+8b519eadcd24bb52b3e35f8deb1278c2,455,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 3471af9f39b27b241b378356a2f2a55d,456,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 70873fb4b2a9ed4368b59294e597b253,457,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 f490591f81d3bf16ed7e5c886bf514c6,458,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -626,8 +626,8 @@ d375fbe9c8a595ab6d6482ce7adbf6b2,621,medium,12,11,codellama-7b|codellama-13b|sql
 31638ddac95da3a55e1685a855c22be3,624,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 56f235cacdeace5412f94e596c7ed1d4,625,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 4998b93caf9ffeaa4f076d39734eca90,626,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-dca96a41007587e69353e5c37acfbed1,627,medium,12,9,codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-47dfb9514efd60626578baafe6f15d73,628,hard,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
+dca96a41007587e69353e5c37acfbed1,627,medium,12,8,codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
+47dfb9514efd60626578baafe6f15d73,628,hard,12,10,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
 e0ff55bef952e2dcd9249459c20ef0e7,629,medium,12,9,codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 a19246fce4c6f73f8da28dfd80ed07d9,630,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 90e4d40b88c4873db175e9f0a95614f4,631,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -685,7 +685,7 @@ e19be262e2b2a45b80af2afccaff6ff6,678,medium,12,11,codellama-7b|codellama-13b|sql
 a2faed215e11efdc15a242177f6a369e,683,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 a91aca91e611cc00d88e4830e527aef7,684,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 9ce7d4ba8e33f5a9bb87ec0199c5fcd2,685,medium,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-bf2e3bf1d5464106d172aeb257a8cb7d,686,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
+bf2e3bf1d5464106d172aeb257a8cb7d,686,medium,12,10,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
 4f4e2d8546ea748351f09cf5d22426ac,687,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 154326341a174f053b1d1d8cfb7a38db,688,medium,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 451ee3cedf70b3d193731878c810df55,689,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -711,7 +711,7 @@ e2c31dfcbb957dde457743d78a42ad03,707,medium,12,11,codellama-7b|codellama-13b|sql
 e8d93a55509d30d6ac20f788e807ef54,709,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 541f541bbf657d0360a4dcb2f02b572c,710,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 ee136d4469ab246656e54010b3f22216,711,easy,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-144b0bd6eb9b483628a7726b48dd0d69,712,easy,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
+144b0bd6eb9b483628a7726b48dd0d69,712,easy,12,11,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
 7b22f2f689125c3d49c9994c2e4bc7bf,713,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 662baeb55c12ca1d085ec4feb537dd94,714,medium,12,9,codellama-7b|codellama-13b|gpt-oss-20b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 5a8a06267103f93a84bb5dc69337f5a0,715,medium,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -748,7 +748,7 @@ c7062ec294a3c4f131c87fb9e6b04348,743,medium,12,10,codellama-7b|codellama-13b|gpt
 cee79841f42b9b5b3630e66c9dc798c3,746,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 5f3c82318d0079f3f5479a9828f6f188,747,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 5e0e4e1875ddc640e4feec793803a217,748,medium,12,10,codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-daf02def16dcaf9cd31cae8181afd6a6,749,easy,12,6,codellama-13b|sqlcoder-15b|gpt-oss-20b|codellama-34b|gemma4-31b|gpt-oss-120b
+daf02def16dcaf9cd31cae8181afd6a6,749,easy,12,7,codellama-13b|sqlcoder-15b|gpt-oss-20b|codellama-34b|gemma4-31b|qwen3.6|gpt-oss-120b
 a2cd2ef0dc645ad5a05f5240aa0a1c51,750,hard,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 ef6d55a77c088980d2235ffeed8fb794,751,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 3f97bf7e5356c423abb8732c9edbc65a,752,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
@@ -765,10 +765,10 @@ e24da46c99d0f0e0e5b065f362816730,762,medium,12,10,codellama-7b|codellama-13b|gpt
 8c1b353c12f0c5894dd6ac65bb59bdf8,763,easy,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 cbda1138dbc4febe58ce603ae97d62db,764,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 9cc6d6657e05df4c5b8a19576aaa1b4b,765,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-147c7f21387f4f8fe1768fca1a6ba4fc,766,easy,12,12,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
+147c7f21387f4f8fe1768fca1a6ba4fc,766,easy,12,11,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|codellama-70b|gpt-oss-120b|llama4-scout
 7f77eb862315be617d331022fa3051da,767,medium,12,10,codellama-7b|codellama-13b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 d2039e0cd2b202df0009f89630f5d77c,768,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
-345ee44545a0b5da1944c009a6a4d1b1,769,medium,12,10,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|llama4-scout
+345ee44545a0b5da1944c009a6a4d1b1,769,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 a95ae3ec84a4478fe2ba16078b12904a,770,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout
 23612769f1557b2837dc4aa6bb0cbc5b,771,medium,12,11,codellama-7b|sqlcoder-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b
 13824da1f700977fb1d353acebc4008d,772,medium,12,11,codellama-7b|codellama-13b|sqlcoder-15b|gpt-oss-20b|qwen3-coder-30b|codellama-34b|gemma4-31b|qwen3.6|codellama-70b|gpt-oss-120b|llama4-scout

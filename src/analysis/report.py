@@ -332,8 +332,8 @@ def plot_split(config: Config, split: str, df: pd.DataFrame, s: pd.DataFrame, fi
     ax.scatter(best["latency_median_s"], best["EX"], s=64, color=SERIES[0],
                edgecolors=SURFACE, linewidths=2, zorder=3)
     for mdl, r in best.iterrows():
-        ax.annotate(mdl, (r["latency_median_s"], r["EX"]), xytext=(5, 4), textcoords="offset points",
-                    fontsize=8, color=TEXT_2)
+        ax.annotate(mdl, (r["latency_median_s"], r["EX"]), xytext=(0, -7), textcoords="offset points",
+                    rotation=90, ha="center", va="top", fontsize=8, color=TEXT_2)
     ax.set_xscale("log")
     ax.set_xlabel("Median-Latenz pro Anfrage (s, log)", color=TEXT_2)
     _style(ax, f"Latenz gegen EX ({split}, {which})", "EX (%)")
