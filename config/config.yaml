@@ -37,13 +37,14 @@ inference:
 # few-shot examples always come from train
 variants:
   zero_shot: {k: 0}
+  zero_shot_values: {k: 0, values: true}
   few_random_k3: {k: 3, strategy: random}
   few_similar_k3: {k: 3, strategy: similar}
   # plus the DB values mentioned in the question, in database spelling
   few_similar_k3_values: {k: 3, strategy: similar, values: true}
 
 selection:
-  dev_variants: [zero_shot, few_random_k3, few_similar_k3, few_similar_k3_values]
+  dev_variants: [zero_shot, zero_shot_values, few_random_k3, few_similar_k3, few_similar_k3_values]
   test_variant: few_similar_k3_values
 
 # ordered small -> large; `think` is fixed per model, reasoning goes to a separate field
