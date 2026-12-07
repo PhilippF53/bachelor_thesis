@@ -1,0 +1,14 @@
+model,variant,easy,medium,hard
+duckdb-nsql-7b,few_similar_k3_values,84.06,97.58,96.83
+codellama-7b,few_similar_k3_values,98.55,93.09,100.0
+sqlcoder-7b,few_similar_k3_values,40.58,11.64,41.27
+codellama-13b,few_similar_k3_values,100.0,99.19,100.0
+sqlcoder-15b,few_similar_k3_values,94.2,77.42,93.65
+gpt-oss-20b,few_similar_k3_values,100.0,99.77,100.0
+qwen3-coder-30b,few_similar_k3_values,98.55,99.77,100.0
+codellama-34b,few_similar_k3_values,100.0,99.65,96.83
+gemma4-31b,few_similar_k3_values,100.0,99.88,100.0
+qwen3.6,few_similar_k3_values,98.55,99.54,98.41
+codellama-70b,few_similar_k3_values,97.1,98.96,93.65
+gpt-oss-120b,few_similar_k3_values,100.0,99.88,100.0
+llama4-scout,few_similar_k3_values,76.81,95.62,100.0

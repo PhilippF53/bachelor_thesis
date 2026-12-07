@@ -1,0 +1,14 @@
+model,variant,no_sql,syntax_error,unknown_table,unknown_column,wrong_table,join_error,wrong_column,value_case,value_error,other_wrong_result
+duckdb-nsql-7b,few_similar_k3_values,0,2,4,3,0,0,25,0,0,0
+codellama-7b,few_similar_k3_values,0,0,2,57,1,0,0,1,0,0
+sqlcoder-7b,few_similar_k3_values,9,140,631,30,26,1,1,5,2,0
+codellama-13b,few_similar_k3_values,0,0,0,2,1,1,0,2,1,0
+sqlcoder-15b,few_similar_k3_values,0,8,3,20,10,11,146,0,6,0
+gpt-oss-20b,few_similar_k3_values,0,0,0,0,0,0,0,1,1,0
+qwen3-coder-30b,few_similar_k3_values,0,0,0,0,1,0,0,1,1,0
+codellama-34b,few_similar_k3_values,0,0,0,5,0,0,0,0,0,0
+gemma4-31b,few_similar_k3_values,0,0,0,0,0,0,0,0,1,0
+qwen3.6,few_similar_k3_values,4,0,0,0,0,0,0,1,1,0
+codellama-70b,few_similar_k3_values,7,1,0,3,0,0,0,3,0,1
+gpt-oss-120b,few_similar_k3_values,0,0,0,0,0,0,0,0,1,0
+llama4-scout,few_similar_k3_values,0,0,0,36,0,0,2,4,12,0

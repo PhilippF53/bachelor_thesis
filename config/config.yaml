@@ -45,7 +45,7 @@ variants:
 
 selection:
   dev_variants: [zero_shot, zero_shot_values, few_random_k3, few_similar_k3, few_similar_k3_values]
-  test_variant: few_similar_k3_values
+  test_variant: zero_shot_values
 
 # ordered small -> large; `think` is fixed per model, reasoning goes to a separate field
 models:

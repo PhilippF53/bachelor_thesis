@@ -1,0 +1,14 @@
+split,model,variant,n,n_scored,EX,EM,F1,VES,R-VES,n_train_dup,EX_excl_train_dup,latency_mean_s,latency_median_s,prompt_tokens_mean,output_tokens_mean,no_sql,output_truncated,em_parse_error_pred,em_parse_error_gold,gold_excluded
+test,duckdb-nsql-7b,few_similar_k3_values,1000,1000,96.6,96.2,97.19,96.89,91.0,126,98.97,1.055,1.115,1330.1,91.8,0,0,9,0,0
+test,codellama-7b,few_similar_k3_values,1000,1000,93.9,87.4,94.0,93.83,84.86,126,93.14,1.114,1.183,1297.8,98.4,0,0,59,0,0
+test,sqlcoder-7b,few_similar_k3_values,1000,1000,15.5,9.0,15.64,23.21,15.11,126,9.5,1.525,1.58,1320.4,101.8,9,0,801,0,0
+test,codellama-13b,few_similar_k3_values,1000,1000,99.3,99.0,99.32,99.32,91.94,126,99.2,1.941,2.057,1297.8,99.4,0,0,2,0,0
+test,sqlcoder-15b,few_similar_k3_values,1000,1000,79.6,49.5,79.98,81.94,76.69,126,77.46,2.268,2.149,1210.3,80.7,0,8,44,0,0
+test,gpt-oss-20b,few_similar_k3_values,1000,1000,99.8,96.8,99.8,100.98,92.45,126,99.77,2.893,2.798,1014.7,268.2,0,0,6,0,0
+test,qwen3-coder-30b,few_similar_k3_values,1000,1000,99.7,98.5,99.9,99.4,91.45,126,99.77,0.801,0.84,967.8,66.5,0,0,4,0,0
+test,codellama-34b,few_similar_k3_values,1000,1000,99.5,98.1,99.5,99.3,90.74,126,99.43,4.059,4.311,1297.8,98.3,0,0,3,0,0
+test,gemma4-31b,few_similar_k3_values,1000,1000,99.9,99.1,99.9,102.71,94.35,126,99.89,8.469,7.391,1009.9,309.2,0,0,0,0,0
+test,qwen3.6,few_similar_k3_values,1000,1000,99.4,98.8,99.5,99.71,92.51,126,99.43,18.919,18.453,993.0,1519.2,4,4,0,0,0
+test,codellama-70b,few_similar_k3_values,1000,1000,98.5,97.4,98.7,98.34,89.9,126,98.51,14.919,15.283,1305.8,194.4,7,1,7,0,0
+test,gpt-oss-120b,few_similar_k3_values,1000,1000,99.9,97.8,99.9,100.12,93.36,126,99.89,3.756,3.819,1014.7,216.0,0,0,7,0,0
+test,llama4-scout,few_similar_k3_values,1000,1000,94.6,93.9,94.87,95.03,88.61,126,97.83,2.409,2.446,1113.2,59.4,0,0,32,0,0
