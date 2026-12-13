@@ -1,0 +1,4 @@
+model,variant,easy,medium,hard
+codellama-13b,few_similar_k3_values,100.0,99.19,100.0
+gpt-oss-20b,few_similar_k3_values,100.0,99.77,100.0
+qwen3-coder-30b,few_similar_k3_values,98.55,99.77,100.0

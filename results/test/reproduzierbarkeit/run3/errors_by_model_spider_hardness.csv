@@ -1,0 +1,5 @@
+model,variant,spider_hardness,unknown_column,wrong_table,join_error,value_case,value_error
+codellama-13b,few_similar_k3_values,medium,2,1,1,2,1
+gpt-oss-20b,few_similar_k3_values,medium,0,0,0,1,1
+qwen3-coder-30b,few_similar_k3_values,easy,0,0,0,1,0
+qwen3-coder-30b,few_similar_k3_values,medium,0,1,0,0,1
